@@ -1,5 +1,5 @@
 # Department Office Records
-Sample forms, guides, and records for a VSU department office.
+This repository provides sample forms, guides, and office records for VSU department office staff to reference and use.
 
 ## Purpose
 This repository keeps our office's guides, templates, and sample records in one place, with a history of every change.
